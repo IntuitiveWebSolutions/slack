@@ -35,7 +35,7 @@
     "named-regexp": "^0.1.1",
     "newrelic": "^5.2.1",
     "pg": "^7.4.1",
-    "probot": "^9.3.1",
+    "probot": "^14.3.2",
     "query-string": "^6.0.0",
     "request": "^2.87.0",
     "sequelize": "^4.44.3",
@@ -46,7 +46,7 @@
   "devDependencies": {
     "acorn": "^6.0.0",
     "aws-sdk": "^2.508.0",
-    "eslint": "^6.1.0",
+    "eslint": "^10.8.0",
     "eslint-config-airbnb-base": "^14.0.0",
     "eslint-config-probot": ">=0.1.0",
     "eslint-plugin-import": "^2.18.2",
